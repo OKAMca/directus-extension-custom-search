@@ -7,11 +7,13 @@ settings:
 overrides:
   '@unhead/vue': 2.1.17
   axios: 1.21.0
+  cross-spawn@7: 7.1.1
   deepmerge: npm:@shivammathur/deepmerge@4.3.2
   joi: 18.3.1
   js-yaml: 4.3.2
   nanoid@5: 5.1.16
-  vite: 8.3.5
+  terser@5: 5.51.3
+  vite: 8.3.7
   vue: ^3.5.45
   zod: 4.6.7
 
@@ -21,7 +23,7 @@ importers:
     devDependencies:
       '@directus/extensions-sdk':
         specifier: 17.1.4
-        version: 17.1.4(@types/node@20.19.43)(@unhead/vue@2.1.17(vue@3.5.45(typescript@5.9.3)))(knex@3.1.0)(pinia@2.3.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(terser@5.51.2)(typescript@5.9.3)
+        version: 17.1.4(@types/node@20.19.43)(@unhead/vue@2.1.17(vue@3.5.45(typescript@5.9.3)))(knex@3.1.0)(pinia@2.3.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(terser@5.51.3)(typescript@5.9.3)
       '@types/node':
         specifier: ^20.12.13
         version: 20.19.43
@@ -955,7 +957,7 @@ packages:
     resolution: {integrity: sha512-+MaE752hU0wfPFJEUAIxqw18+20euHHdxVtMvbFcOEpjEyfqXH/5DCoTHiVJ0J29EhTJdoTkjEv5YBKU9dnoTw==}
     engines: {node: ^20.19.0 || >=22.12.0}
     peerDependencies:
-      vite: 8.3.5
+      vite: 8.3.7
       vue: ^3.5.45
 
   '@vue/compiler-core@3.5.45':
@@ -1124,8 +1126,8 @@ packages:
       typescript:
         optional: true
 
-  cross-spawn@7.0.6:
-    resolution: {integrity: sha512-uV2QOWP2nWzsy2aMp8aRibhi9dlzF5Hgh5SHaB9OiTGEyDTiJJyx0uy51QXdyWbtAHNua4XJzUKca3OzKUd3vA==}
+  cross-spawn@7.1.1:
+    resolution: {integrity: sha512-5C1f5EJPk6MZcJQRmWrfv8T5Vo+9H/OIZTOJdrTAZlmQDeMdmZxMQD6IHJMkvmF253SajbDvJ8UHJy3xjj9tyA==}
     engines: {node: '>= 8'}
 
   css-declaration-sorter@7.4.0:
@@ -2089,8 +2091,8 @@ packages:
     resolution: {integrity: sha512-3RTvqKZcK/17jnJ8rMKFXbyNogywTs1z0gVPPwFsJGX46rkmUHOdIaSQ/aVO1rS7nH+soiXiWk7rvUXxndm8Dg==}
     engines: {node: '>=8.0.0'}
 
-  terser@5.51.2:
-    resolution: {integrity: sha512-bWnjSNscmuI+GJze6ZupnHP8G/cTcsJF+bXCeQknk2SHQsgbNJnLrqiH9jZ2W4STPVXH2mDKKRX3iwPhc9Cn/Q==}
+  terser@5.51.3:
+    resolution: {integrity: sha512-j5jPZZ6Sz0Eg2unusKhdRzUhUlHXJ3Bw2AkIXyJ6AqajWwihUlZOdJS+KSnZzmtVk6mFGdm3hHg0+M2sgyEz5Q==}
     engines: {node: '>=10'}
     hasBin: true
 
@@ -2137,8 +2139,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  vite@8.3.5:
-    resolution: {integrity: sha512-z1YpjieJ9g0ebTmQpLBv/oq9E3F9EIlOe+7LahW8SrE3LTiG3udBRUXQOlYXP9b+IC2q2phHeVxj9xGlw34OEQ==}
+  vite@8.3.7:
+    resolution: {integrity: sha512-oxh0dMxrayBr33ScJvvBJ2HBQ2jc1TBrXKR2NyL/MJ9WPuX19mN2DXWUmywKdyw5RFVQBo8hmtb2FMC0LHrnng==}
     engines: {node: ^20.19.0 || >=22.12.0}
     hasBin: true
     peerDependencies:
@@ -2151,7 +2153,7 @@ packages:
       sass-embedded: ^1.70.0
       stylus: '>=0.54.8'
       sugarss: ^5.0.0
-      terser: ^5.16.0
+      terser: 5.51.3
       tsx: ^4.8.1
       yaml: ^2.4.2
     peerDependenciesMeta:
@@ -2405,7 +2407,7 @@ snapshots:
 
   '@directus/constants@14.3.0': {}
 
-  '@directus/extensions-sdk@17.1.4(@types/node@20.19.43)(@unhead/vue@2.1.17(vue@3.5.45(typescript@5.9.3)))(knex@3.1.0)(pinia@2.3.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(terser@5.51.2)(typescript@5.9.3)':
+  '@directus/extensions-sdk@17.1.4(@types/node@20.19.43)(@unhead/vue@2.1.17(vue@3.5.45(typescript@5.9.3)))(knex@3.1.0)(pinia@2.3.1(typescript@5.9.3)(vue@3.5.45(typescript@5.9.3)))(terser@5.51.3)(typescript@5.9.3)':
     dependencies:
       '@directus/composables': 11.4.1(vue@3.5.45(typescript@5.9.3))
       '@directus/constants': 14.3.0
@@ -2419,7 +2421,7 @@ snapshots:
       '@rollup/plugin-replace': 6.0.3(rollup@4.59.0)
       '@rollup/plugin-terser': 1.0.0(rollup@4.59.0)
       '@rollup/plugin-virtual': 3.0.2(rollup@4.59.0)
-      '@vitejs/plugin-vue': 6.0.1(vite@8.3.5(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.2))(vue@3.5.45(typescript@5.9.3))
+      '@vitejs/plugin-vue': 6.0.1(vite@8.3.7(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.3))(vue@3.5.45(typescript@5.9.3))
       chalk: 5.6.2
       commander: 14.0.2
       esbuild: 0.26.0
@@ -2431,7 +2433,7 @@ snapshots:
       rollup-plugin-esbuild: 6.2.1(esbuild@0.26.0)(rollup@4.59.0)
       rollup-plugin-styler: 2.0.0(rollup@4.59.0)(typescript@5.9.3)
       semver: 7.7.3
-      vite: 8.3.5(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.2)
+      vite: 8.3.7(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.3)
       vue: 3.5.45(typescript@5.9.3)
     transitivePeerDependencies:
       - '@types/node'
@@ -2919,7 +2921,7 @@ snapshots:
     dependencies:
       serialize-javascript: 7.1.4
       smob: 1.6.2
-      terser: 5.51.2
+      terser: 5.51.3
     optionalDependencies:
       rollup: 4.59.0
 
@@ -3131,10 +3133,10 @@ snapshots:
       unhead: 2.1.17
       vue: 3.5.45(typescript@5.9.3)
 
-  '@vitejs/plugin-vue@6.0.1(vite@8.3.5(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.2))(vue@3.5.45(typescript@5.9.3))':
+  '@vitejs/plugin-vue@6.0.1(vite@8.3.7(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.3))(vue@3.5.45(typescript@5.9.3))':
     dependencies:
       '@rolldown/pluginutils': 1.0.0-beta.29
-      vite: 8.3.5(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.2)
+      vite: 8.3.7(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.3)
       vue: 3.5.45(typescript@5.9.3)
 
   '@vue/compiler-core@3.5.45':
@@ -3311,7 +3313,7 @@ snapshots:
     optionalDependencies:
       typescript: 5.9.3
 
-  cross-spawn@7.0.6:
+  cross-spawn@7.1.1:
     dependencies:
       path-key: 3.1.1
       shebang-command: 2.0.0
@@ -3506,7 +3508,7 @@ snapshots:
   execa@9.6.0:
     dependencies:
       '@sindresorhus/merge-streams': 4.0.0
-      cross-spawn: 7.0.6
+      cross-spawn: 7.1.1
       figures: 6.1.0
       get-stream: 9.0.1
       human-signals: 8.0.1
@@ -4263,7 +4265,7 @@ snapshots:
 
   tarn@3.1.2: {}
 
-  terser@5.51.2:
+  terser@5.51.3:
     dependencies:
       '@jridgewell/source-map': 0.3.11
       acorn: 8.19.0
@@ -4304,7 +4306,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  vite@8.3.5(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.2):
+  vite@8.3.7(@types/node@20.19.43)(esbuild@0.26.0)(terser@5.51.3):
     dependencies:
       lightningcss: 1.33.0
       picomatch: 4.0.7
@@ -4315,7 +4317,7 @@ snapshots:
       '@types/node': 20.19.43
       esbuild: 0.26.0
       fsevents: 2.3.3
-      terser: 5.51.2
+      terser: 5.51.3
 
   vue-demi@0.14.10(vue@3.5.45(typescript@5.9.3)):
     dependencies:
